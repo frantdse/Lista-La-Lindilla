@@ -61,6 +61,12 @@ https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 
 # Variedad
 
+#EXTINF:-1 tvg-id="1610" tvg-name="El Gourmet" group-title="Variedad" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/3840px-El_Gourmet_logo.svg.png", El Gourmet
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="0648" tvg-name="Garage TV" group-title="Variedad" tvg-logo="https://i.ibb.co/8gxqLTwF/Large-Logo-Garage-TV2019-png-c7694a48fbe8a1685d4eee68cbafe44e.png", Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8
+
 #EXTINF:-1 tvg-id="0636" tvg-name="TVE" group-title="Variedad" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Logo_TVE-Internacional.svg/3840px-Logo_TVE-Internacional.svg.png", Television Española
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 
@@ -69,12 +75,6 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
 #EXTINF:-1 tvg-id="ar0036" tvg-name="Chacra TV" group-title="Variedad" tvg-logo="https://files.catbox.moe/5pftk5.png", Chacra TV
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
-
-#EXTINF:-1 tvg-id="1610" tvg-name="El Gourmet" group-title="Variedad" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/3840px-El_Gourmet_logo.svg.png", El Gourmet
-https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="0648" tvg-name="Garage TV" group-title="Variedad" tvg-logo="https://i.ibb.co/8gxqLTwF/Large-Logo-Garage-TV2019-png-c7694a48fbe8a1685d4eee68cbafe44e.png", Garage TV
-https://stream1.sersat.com/hls/garagetv.m3u8
 
 #EXTINF:-1 tvg-id="0530" tvg-name="Canal 20 Copan Ruinas" group-title="Variedad" tvg-logo="https://i.ibb.co/Ngr7kCHm/1000141512.png", CTV Internacional
 https://tv.webmedialive.com/ctvinternacional/live/playlist.m3u8
