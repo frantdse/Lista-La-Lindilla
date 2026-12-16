@@ -90,7 +90,7 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Latina TV" group-title="Radios" tvg-logo="https://www.latina101.com.ar/assets/LATINA_LOGO-DejT1LZw.png", Latina TV
 https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8
 
-#EXTINF:-1 tvg-id="0533" tvg-name="Allegro TV" group-title="Radios" tvg-logo="https://allegrospatial.com/img/logo_es.png" group-title="General", Allegro TV
+#EXTINF:-1 tvg-id="0533" tvg-name="Allegro TV" group-title="Radios" tvg-logo="https://allegrospatial.com/img/logo_es.png", Allegro TV
 http://190.7.19.197:9000/play/a098/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Aspen 102.3" group-title="Radios" tvg-logo="https://i.postimg.cc/KjLPYnSq/1000013311.png", Aspen 102.3
