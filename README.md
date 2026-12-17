@@ -66,9 +66,9 @@ Abrí `index.html` en un navegador o usá un servidor local de desarrollo, como 
 └── README.md
 ```
 
-## Contribuir
+## 💖 Contribuciones
 
-Las sugerencias y mejoras son bienvenidas. Para reportar un problema o compartir una idea, [abrí un issue](https://github.com/frantdse/Lista-La-Lindilla/issues). También podés enviar un pull request con una descripción clara de tus cambios. 😊
+Las sugerencias y mejoras son bienvenidas. Para reportar un problema o compartir una idea, [abrí un issue](https://github.com/frantdse/Lista-La-Lindilla/issues). También podés enviar un pull request con una descripción clara de tus cambios, gracias!!. 😊
 
 ## Contacto
 
