@@ -73,8 +73,8 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="0205" tvg-name="DW Español" group-title="Variedad" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/3840px-Deutsche_Welle_symbol_2012.svg.png", DW Español
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
-#EXTINF:-1 tvg-id="0530" tvg-name="Panc TV" group-title="Variedad" tvg-logo="https://files.catbox.moe/7eu1eh.png", Panc TV
-https://panctv.ddns.net/hls/ar/live.m3u8
+#EXTINF:-1 tvg-id="1409" tvg-name="Tyc Sports Star" group-title="Variedad" tvg-logo="https://files.catbox.moe/7eu1eh.png", Tyc Sports Star
+http://45.170.130.224:8000/play/a020/index.m3u8
 
 #EXTINF:-1 tvg-id="0985" tvg-name="ENT Channel" group-title="Variedad" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png", ENT Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
