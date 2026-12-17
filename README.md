@@ -17,7 +17,9 @@
 
 ## El proyecto
 
-**La Lindilla** es un proyecto multimedia público y gratuito creado en Santiago del Estero, Argentina. Reúne una página web y una lista M3U con señales de televisión y radio para reproductores compatibles.
+**La Lindilla** es una lista IPTV pública y gratuita creada en el norte argentino. Reúne una página web y una lista M3U con señales de televisión y radio para reproductores compatibles.
+
+Nació como una forma sencilla de acercar contenido abierto a familiares y amistades. Hoy sigue creciendo junto a una comunidad de más de 700 personas en Argentina y otros lugares. 🌸
 
 Nació como una forma sencilla de acercar contenido abierto a familiares y amistades. Hoy sigue creciendo junto a una comunidad de más de 700 personas en Argentina y otros lugares. 🌸
 
