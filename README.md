@@ -21,8 +21,6 @@
 
 Nació como una forma sencilla de acercar contenido abierto a familiares y amistades. Hoy sigue creciendo junto a una comunidad de más de 700 personas en Argentina y otros lugares. 🌸
 
-Nació como una forma sencilla de acercar contenido abierto a familiares y amistades. Hoy sigue creciendo junto a una comunidad de más de 700 personas en Argentina y otros lugares. 🌸
-
 ## Qué vas a encontrar
 
 - **Lista M3U remota** para cargar en reproductores compatibles.
